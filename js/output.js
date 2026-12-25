@@ -2,8 +2,7 @@
 //
 // Turns a saved `state` (see js/store.js) into a Markdown document for each
 // mode. The Passage finale (buildCompass + renderOutputScreen) is wired in
-// js/app.js now; the other assemblers are called by their card flows in a
-// later milestone and are exercised here only by js/output.test.html.
+// js/app.js; the other assemblers are for the card flows.
 //
 // Rules, from the skill references and issue #5:
 //   - Verbatim wins. Prefer `answer.other` / `answer.text` over the label of a
