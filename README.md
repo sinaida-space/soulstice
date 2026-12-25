@@ -100,6 +100,7 @@ and `js/app.js`, which carry the frozen contracts verbatim.
 - Requirements: a modern browser with ES modules and localStorage; answers stay on the device
 - Handing over: the frozen data contracts are in the module headers of js/store.js, js/card.js and js/app.js; the copy draft is in CONTENT.md; run `node tools/validate.mjs` after data edits; licence terms are in LICENSE
 - Contact: https://sinaida.eu/collaborate
+- Instagram: [@theswansarenotwhattheyseem](https://www.instagram.com/theswansarenotwhattheyseem/)
 
 ## How this was made
 

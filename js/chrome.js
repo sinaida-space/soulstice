@@ -379,7 +379,7 @@ export function renderFooter() {
   ];
   const external = [
     { href: "https://sinaida.eu", label: "sinaida.eu ↗" },
-    { href: "https://www.instagram.com/sin.ai.da/", label: "Instagram ↗" }
+    { href: "https://www.instagram.com/theswansarenotwhattheyseem/", label: "Instagram ↗" }
   ];
   for (const item of internal) {
     links.appendChild(el("a", { class: "sitefooter__link", href: item.href }, item.label));

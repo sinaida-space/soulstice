@@ -194,8 +194,8 @@ export function renderWelcome() {
   links.appendChild(
     el(
       "a",
-      { href: "https://www.instagram.com/sin.ai.da/", target: "_blank", rel: "noopener" },
-      "Instagram @sin.ai.da ↗"
+      { href: "https://www.instagram.com/theswansarenotwhattheyseem/", target: "_blank", rel: "noopener" },
+      "Instagram @theswansarenotwhattheyseem ↗"
     )
   );
   root.appendChild(links);
