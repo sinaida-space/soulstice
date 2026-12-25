@@ -55,7 +55,7 @@ Button: **Begin**
 
 Soulstice was made by Sinaida Krivchenko, a new-media artist in Prague. She builds interactive projections and visual systems for stages and performances, and now and then a tool like this one. She trained as an engineer before moving to art full time.
 
-sinaida.eu ↗ · Instagram @sin.ai.da ↗
+sinaida.eu ↗ · Instagram @theswansarenotwhattheyseem ↗
 
 ---
 
